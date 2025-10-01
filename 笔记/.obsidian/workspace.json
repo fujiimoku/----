@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "大三上/祭祖/作业说明.md",
+                "file": "大三上/机器学习/第二章.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "作业说明"
+              "title": "第二章"
             }
           },
           {
@@ -49,8 +49,7 @@
               "title": "第二课：应用层"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -107,8 +106,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 259.5,
-    "collapsed": true
+    "width": 259.5
   },
   "right": {
     "id": "4a45a42b0e47f8a3",
@@ -124,7 +122,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "大三上/计网/第二课：应用层.md",
+                "file": "大三上/机器学习/第二章.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -134,7 +132,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "第二课：应用层 的反向链接列表"
+              "title": "第二章 的反向链接列表"
             }
           },
           {
@@ -172,21 +170,21 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "大三上/计网/第二课：应用层.md",
+                "file": "大三上/机器学习/第二章.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "第二课：应用层 的大纲"
+              "title": "第二章 的大纲"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -199,30 +197,33 @@
       "bases:创建新数据库": false
     }
   },
-  "active": "0a0bc7ff95ce38ca",
+  "active": "21401d6847fcda0c",
   "lastOpenFiles": [
-    "Pasted image 20250924120224.png",
-    "Pasted image 20250924120114.png",
-    "Pasted image 20250924114801.png",
-    "Pasted image 20250924114645.png",
-    "Pasted image 20250924113614.png",
-    "Pasted image 20250924113210.png",
-    "Pasted image 20250924112507.png",
-    "Pasted image 20250924112014.png",
-    "Pasted image 20250924111842.png",
-    "Pasted image 20250924110752.png",
-    "Pasted image 20250924110501.png",
+    "软工/单元测试.md",
+    "大三上/汇编/词义分析.md",
+    "Pasted image 20250930110648.png",
+    "Pasted image 20250930110450.png",
+    "Pasted image 20250930110059.png",
+    "Pasted image 20250930104600.png",
+    "Pasted image 20250930100851.png",
+    "大三上/汇编/编译示例与形式语言简顾.md",
+    "大三上/机器学习/第二章.md",
+    "Pasted image 20250929165437.png",
+    "Pasted image 20250929165013.png",
+    "Pasted image 20250929164938.png",
+    "Pasted image 20250929164925.png",
+    "Pasted image 20250929164816.png",
+    "大三上/祭祖/Floating Point.md",
+    "大三上/祭祖/作业说明.md",
+    "软工",
     "大三上/祭祖/Bits, Bytes, and Integers.md",
     "大三上/计网/第二课：应用层.md",
-    "大三上/祭祖/作业说明.md",
-    "大三上/汇编/编译示例与形式语言简顾.md",
     "未命名.base",
     "大三上/机器学习/二.md",
     "大三上/计网/第一课.md",
     "本学期课程考核占比汇总.md",
     "大三上/汇编",
     "大三上/机器学习/一.md",
-    "大三上/机器学习/第二章.md",
     "pic",
     "新建文件夹",
     "英语/听力.md",
