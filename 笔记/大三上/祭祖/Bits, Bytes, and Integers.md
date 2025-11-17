@@ -23,6 +23,13 @@
 ![[Pasted image 20250922101938.png]]
 我们的电脑一般都是小端
 
+
+> [!NOTE] 小端负数转换方法
+> 73 ff ff ff
+> 只看低 8 位 `0x73 = 115`  
+   因为是负数（高位为 1） → 用公式：值=115-256=-141
+
+
 ```c
 void show_bytes(pointer start, int len){
 	int i;
