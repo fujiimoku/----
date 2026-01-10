@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "大三上/祭祖/Logic Design.md",
+                "file": "大三上/计网/第八节：网络安全.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Logic Design"
+              "title": "第八节：网络安全"
             }
           }
         ]
@@ -78,7 +78,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 259.5
+    "width": 307.5
   },
   "right": {
     "id": "4a45a42b0e47f8a3",
@@ -94,7 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "大三上/计网/FTP.md",
+                "file": "大三上/机器学习/rl复习.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "FTP 的反向链接列表"
+              "title": "rl复习 的反向链接列表"
             }
           },
           {
@@ -142,13 +142,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "大三上/祭祖/作业/HW3.md",
+                "file": "大三上/计网/第八节：网络安全.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "HW3 的大纲"
+              "title": "第八节：网络安全 的大纲"
             }
           }
         ],
@@ -172,42 +172,43 @@
   },
   "active": "7c9228747aa7f2f1",
   "lastOpenFiles": [
-    "pic/Pasted image 20251112103455.png",
-    "pic/Pasted image 20251112102108.png",
-    "pic/Pasted image 20251112101552.png",
-    "pic/Pasted image 20251112100027.png",
-    "pic/Pasted image 20251112095755.png",
-    "pic/Pasted image 20251010200740.png",
-    "pic/Pasted image 20251011101120.png",
-    "pic/Pasted image 20251011100142.png",
-    "pic/Pasted image 20251110110055.png",
-    "pic/Pasted image 20251107151124.png",
-    "pic/Pasted image 20251105114758.png",
+    "pic/Pasted image 20251217145142.png",
+    "pic/Pasted image 20251217132825.png",
+    "pic/Pasted image 20251216211617.png",
+    "pic/Pasted image 20251216210601.png",
+    "pic/Pasted image 20251214160714.png",
+    "pic/Pasted image 20251214160555.png",
+    "pic/Pasted image 20251214160456.png",
+    "pic/Pasted image 20251214160435.png",
+    "pic/Pasted image 20251214155456.png",
+    "pic/Pasted image 20251214155443.png",
+    "pic/Pasted image 20251214155358.png",
     "大三上/计网/第五节：链路层.md",
-    "大三上/祭祖/Logic Design.md",
-    "大三上/祭祖/attacklab.md",
-    "大三上/祭祖/作业/HW3.md",
-    "未命名.md",
-    "大三上/计网/第三节：传输层.md",
-    "大三上/祭祖/Machine-Level Programming II 之  Arithmetic & Control.md",
-    "大三上/祭祖/Bits, Bytes, and Integers.md",
-    "大三上/祭祖/Machine-Level Programming  之 Procedures.md",
-    "大三上/祭祖/Machine Level Programming   之  Basics.md",
-    "大三上/祭祖/作业/HW2.md",
-    "大三上/祭祖/机器级指令再整理.md",
-    "大三上/祭祖/Machine-Level Programming V之 Advanced Topics.md",
+    "大三上/计网/第八节：网络安全.md",
     "大三上/计网/第四节：网络层.md",
-    "大三上/机器学习/作业一.md",
-    "大三上/机器学习/第三章  支持向量机.md",
-    "大三上/机器学习/第二章.md",
-    "大三上/祭祖/内存寄存器.md",
-    "本学期课程考核占比汇总.md",
-    "大三上/汇编/DragonLexerGrammar_summary.md",
-    "大三上/汇编/编译示例与形式语言简顾.md",
-    "大三上/汇编/作业.md",
-    "大三上/汇编/词义分析.md",
+    "大三上/计网/第三节：传输层.md",
+    "大三上/计网/第二课：应用层.md",
     "大三上/祭祖/datalab.md",
-    "大三上/计网/HTTP报文.md",
+    "大三上/祭祖/未命名.md",
+    "大三上/汇编/汇编部分第四张ppt.md",
+    "大三上/汇编/汇编第三张ppt.md",
+    "大三上/汇编/汇编部分第二张ppt.md",
+    "大三上/汇编/词义分析.md",
+    "大三上/汇编/汇编部分第一张ppt.md",
+    "大三上/汇编/中间代码.md",
+    "大三上/汇编/语法分析补.md",
+    "大三上/汇编/语法分析.md",
+    "大三上/汇编/未命名.md",
+    "大三上/汇编/HW1.md",
+    "大三上/汇编/编译示例与形式语言简顾.md",
+    "大三上/祭祖/Machine-Level Programming  之 Procedures.md",
+    "大三上/祭祖/Machine-Level Programming II 之  Arithmetic & Control.md",
+    "大三上/祭祖/Machine-Level Programming V之 Advanced Topics.md",
+    "大三上/祭祖/Machine Level Programming   之  Basics.md",
+    "大三上/祭祖/Logic Design.md",
+    "大三上/祭祖/内存寄存器.md",
+    "大三上/祭祖/Floating Point.md",
+    "软工/未命名",
     "大三上/祭祖/作业",
     "未命名.canvas",
     "未命名",
@@ -217,7 +218,6 @@
     "pic",
     "新建文件夹",
     "大三上/祭祖",
-    "英语",
-    "大三上/计网"
+    "英语"
   ]
 }
