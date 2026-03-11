@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "88116a882a0d2c2d",
+        "id": "b209a8b8f8288e37",
         "type": "tabs",
         "children": [
           {
-            "id": "7c9228747aa7f2f1",
+            "id": "0c91193a33b4adb4",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "大三上/计网/第八节：网络安全.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "第八节：网络安全"
+              "title": "新标签页"
             }
           }
         ]
@@ -53,7 +49,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "CSMA",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -142,13 +138,12 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "大三上/计网/第八节：网络安全.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "第八节：网络安全 的大纲"
+              "title": "大纲"
             }
           }
         ],
@@ -161,17 +156,43 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "bases:新建数据库": false,
       "switcher:打开快速切换": false,
       "graph:查看关系图谱": false,
       "canvas:新建白板": false,
       "daily-notes:打开/创建今天的日记": false,
       "templates:插入模板": false,
-      "command-palette:打开命令面板": false,
-      "bases:创建新数据库": false
+      "command-palette:打开命令面板": false
     }
   },
-  "active": "7c9228747aa7f2f1",
+  "active": "0c91193a33b4adb4",
   "lastOpenFiles": [
+    "大三上/机器学习/二.md",
+    "大三上/机器学习/一.md",
+    "大三上/机器学习/作业二.md",
+    "大三上/机器学习/作业四.md",
+    "大三上/祭祖/Machine-Level Programming V之 Advanced Topics.md",
+    "大三上/祭祖/Machine-Level Programming II 之  Arithmetic & Control.md",
+    "大三上/祭祖/Machine-Level Programming  之 Procedures.md",
+    "大三上/祭祖/Machine Level Programming   之  Basics.md",
+    "大三上/祭祖/Floating Point.md",
+    "大三上/祭祖/Bits, Bytes, and Integers.md",
+    "大三上/计网/第七节：多媒体.md",
+    "大三上/计网/第六节：网络层.md",
+    "大三上/计网/第五节：链路层.md",
+    "大三上/计网/第四节：网络层.md",
+    "大三上/计网/第三节：传输层.md",
+    "大三上/计网/第二课：应用层.md",
+    "大三上/计网/第一课.md",
+    "大三上/机器学习/tree复习.md",
+    "大三上/机器学习/theory复习.md",
+    "大三上/机器学习/svm复习.md",
+    "大三上/机器学习/rl复习.md",
+    "大三上/机器学习/lm 复习.md",
+    "大三上/机器学习/boosting复习.md",
+    "大三上/汇编/中间代码.md",
+    "大三上/汇编/语法制导.md",
+    "大三上/汇编/语法分析补.md",
     "pic/屏幕截图 2025-11-21 165310.png",
     "pic/屏幕截图 2025-11-21 163148.png",
     "pic/屏幕截图 2025-11-21 161846.png",
@@ -182,32 +203,6 @@
     "pic/屏幕截图 2025-11-20 212334.png",
     "pic/屏幕截图 2025-11-20 212318.png",
     "pic/屏幕截图 2025-11-19 193841.png",
-    "pic/Pasted image 20260104153407.png",
-    "大三上/计网/第五节：链路层.md",
-    "大三上/计网/第八节：网络安全.md",
-    "大三上/计网/第四节：网络层.md",
-    "大三上/计网/第三节：传输层.md",
-    "大三上/计网/第二课：应用层.md",
-    "大三上/祭祖/datalab.md",
-    "大三上/祭祖/未命名.md",
-    "大三上/汇编/汇编部分第四张ppt.md",
-    "大三上/汇编/汇编第三张ppt.md",
-    "大三上/汇编/汇编部分第二张ppt.md",
-    "大三上/汇编/词义分析.md",
-    "大三上/汇编/汇编部分第一张ppt.md",
-    "大三上/汇编/中间代码.md",
-    "大三上/汇编/语法分析补.md",
-    "大三上/汇编/语法分析.md",
-    "大三上/汇编/未命名.md",
-    "大三上/汇编/HW1.md",
-    "大三上/汇编/编译示例与形式语言简顾.md",
-    "大三上/祭祖/Machine-Level Programming  之 Procedures.md",
-    "大三上/祭祖/Machine-Level Programming II 之  Arithmetic & Control.md",
-    "大三上/祭祖/Machine-Level Programming V之 Advanced Topics.md",
-    "大三上/祭祖/Machine Level Programming   之  Basics.md",
-    "大三上/祭祖/Logic Design.md",
-    "大三上/祭祖/内存寄存器.md",
-    "大三上/祭祖/Floating Point.md",
     "软工/未命名",
     "大三上/祭祖/作业",
     "未命名.canvas",
